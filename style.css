@@ -6,13 +6,15 @@ body {
 h1 {
 	color: darkslateblue;
 	font-family: Monaco, serif;
-	font-size: 80
+	font-size: 80;
+	border-style: double;
+	border-color: darkgrey;	
 }
 
 img {
-	border-style: double;
+	border-style: solid;
 	color: darkgrey;
-	border-radius: 50%;
+	border-radius: 8%;
 	opacity: 0.8;
 }
 
@@ -28,6 +30,7 @@ ul {
   width: 200px;
   background-color: antiquewhite;
 	border-style: solid; 
+	border-width: thin;
 	color: darkgrey;
 	opacity: 0.8;
 }
